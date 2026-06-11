@@ -1,0 +1,10 @@
+ticket_id,customer_name,order_id,product,message,expected_category,expected_priority
+TCK-001,Ahmed Khan,SC-10291,AirBeat Headphones,"My headphones arrived yesterday but the left earbud is not working. Can I get a replacement or refund?",Damaged Item,Medium
+TCK-002,Sarah Lee,SC-10444,PowerGo USB-C Charger,"My charger stopped working after two months. Is it covered by warranty?",Warranty Claim,Medium
+TCK-003,Omar Ali,SC-10777,BoomBox Speaker,"My package tracking has not updated for 9 business days and I never received it.",Lost Package,High
+TCK-004,Emma Brown,SC-10991,FitTime Smartwatch,"I want to sue your company. Nobody is helping me with my refund.",Escalation Required,High
+TCK-005,Daniel Park,SC-11112,KeyPro Wireless Keyboard,"The keyboard will not connect to my laptop even after restarting Bluetooth.",Technical Troubleshooting,Medium
+TCK-006,Ayesha Noor,SC-11551,ErgoStand Laptop Stand,"I ordered the wrong laptop stand yesterday. Can I cancel before it ships?",Cancellation Request,Low
+TCK-007,Maria Garcia,SC-12001,AirBeat Headphones,"I opened the headphones but I do not like the fit. Can I return them?",Return Request,Medium
+TCK-008,James Wilson,SC-12221,FitTime Smartwatch,"I cannot log in to my account and the reset email is not arriving.",Account Issue,Low
+TCK-009,Fatima Hassan,SC-13009,BoomBox Speaker,"I already contacted support three times and this speaker still sounds distorted. I am very angry.",Escalation Required,High

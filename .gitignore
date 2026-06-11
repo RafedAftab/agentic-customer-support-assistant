@@ -1,0 +1,11 @@
+.env
+.venv/
+vectorstore/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml
+*.log
+*.mp4
