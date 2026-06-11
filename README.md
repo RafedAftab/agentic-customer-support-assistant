@@ -114,12 +114,16 @@ Expected output includes category, priority, sentiment, summary, missing informa
 
 ## Screenshots
 
-Add screenshots of:
+Portfolio screenshots are included in `screenshots/`:
 
-- Chat tab with cited answer
-- Ticket triage result
-- Retrieved context expander
-- Knowledge base tab
+- `chat_dashboard.png`
+- `query_example.png`
+- `citations_and_sources.png`
+- `ticket_dashboard.png`
+- `ticket_generation.png`
+- `ticket_response.png`
+
+The local demo video is not tracked in Git because large videos are better hosted on Loom, YouTube, Google Drive, GitHub Releases, or Git LFS.
 
 ## Limitations
 
